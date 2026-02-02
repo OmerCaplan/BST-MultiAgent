@@ -1,0 +1,23 @@
+# BST Multi-Agent Paper Analysis System
+# Requirements
+
+# Core Dependencies
+pdfplumber>=0.9.0
+pypdf>=3.0.0
+anthropic>=0.25.0
+
+# Database
+# sqlite3 is built-in
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+
+# Optional: Report Generation
+reportlab>=4.0.0
+
+# Optional: Data Analysis
+pandas>=2.0.0
